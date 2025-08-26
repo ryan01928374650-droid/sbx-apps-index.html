@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SBX Apps Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./assets/css/sbx.css">
+</head>
+<body class="bg-gray-50 text-slate-900">
+  <!-- Shared header -->
+  <div data-include="/partials/header.html"></div>
+
+  <main class="max-w-6xl mx-auto p-6 space-y-6">
+    <h1 class="text-2xl md:text-3xl font-semibold">SBX — Tools for Trades</h1>
+
+    <section class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <a href="/apps/invoice.html" class="block rounded-2xl bg-white border p-5 hover:shadow">
+        <div class="flex items-center gap-3">
+          <span class="text-xl">🧾</span>
+          <div>
+            <div class="font-semibold">Invoice Generator (CIS/DRC)</div>
+            <p class="text-sm text-slate-600">Create VAT/CIS-correct invoices, save locally, make PDFs.</p>
+          </div>
+        </div>
+      </a>
+
+      <a href="/apps/quote.html" class="block rounded-2xl bg-white border p-5 hover:shadow">
+        <div class="flex items-center gap-3">
+          <span class="text-xl">📋</span>
+          <div>
+            <div class="font-semibold">Quote Builder</div>
+            <p class="text-sm text-slate-600">Simple quotes you can turn into invoices later.</p>
+          </div>
+        </div>
+      </a>
+
+      <!-- Add more tiles later… -->
+    </section>
+  </main>
+
+  <script src="/assets/js/include.js"></script>
+</body>
+</html>
